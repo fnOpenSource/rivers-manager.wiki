@@ -1,7 +1,7 @@
 ----
 1 ** Instances State ** 
 ----
-
+![image](https://github.com/fnOpenSource/rivers-manager/blob/master/Instances%20State.jpg)
  ** 1) * pool status
 |值|作用        
 |Active Connections     |已被占用资源|
