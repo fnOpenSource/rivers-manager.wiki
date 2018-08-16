@@ -3,7 +3,7 @@
 ----
 {{https://github.com/fnOpenSource/rivers-manager/blob/master/Instances%20State.jpg|States}}
 
- ** 1) * pool status
+ ** 1) pool status
 |值|作用        
 |Active Connections     |已被占用资源|
 |Free Connections    |线程池中已建立且空闲资源|
