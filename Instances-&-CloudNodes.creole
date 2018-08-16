@@ -1,8 +1,13 @@
 ----
 1 ** Instances State ** 
 ----
+ ** 1) * pool status
+|值|作用        
+|Active Connections     |已被占用资源|
+|Free Connections    |线程池中已建立且空闲资源|
+|Max Connections     |线程池可建立最大资源数| 
 
- ** 1) 增量线程状态 
+ ** 2) 增量线程状态 
 |值|作用        
 |stop     |全量、增量不可运行|
 |ready     |全量、增量都可以进入running|
